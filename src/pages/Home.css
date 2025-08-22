@@ -1,0 +1,99 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: gold;
+  letter-spacing: 2px;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: gold;
+  letter-spacing: 2px;
+}
+
+/* Horizontal nav links */
+.nav-links {
+  display: flex;           /* horizontal layout */
+  gap: 30px;               /* space between links */
+  list-style: none;
+  align-items: center;     /* vertically center icons and text */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;               /* space between icon and text */
+  font-size: 1.4rem;       /* bigger text */
+  color: gold;             /* link color */
+  text-decoration: none;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;          /* lighter gold on hover */
+  transform: scale(1.1);
+}
+
+.nav-icon {
+  font-size: 1.5rem;       /* icon size */
+  vertical-align: middle;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  color: white;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 1.3rem;
+}
+
+.hero-btn {
+  background: gold;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.hero-btn:hover {
+  background: #ffcc00;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  font-size: 0.9rem;
+}
